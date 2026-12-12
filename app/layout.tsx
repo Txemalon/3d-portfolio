@@ -23,6 +23,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://txemaalbero.com"),
   title: "Txema Albero — Software Engineer & Tech Lead",
   description:
     "Portfolio inmersivo de Txema Albero — Software Engineer / Tech Lead. Experiencias web 3D con Next.js y React Three Fiber.",
@@ -30,15 +31,17 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Txema Albero — Software Engineer & Tech Lead",
     description:
-      "Portfolio inmersivo con escena 3D interactiva. Next.js, React Three Fiber, GLSL.",
+      "Software Engineer & Tech Lead: ERPs a medida con Odoo, automatización de procesos y aplicaciones full-stack con Python y Next.js.",
     type: "website",
     locale: "es_ES",
+    url: "https://txemaalbero.com",
+    siteName: "Txema Albero",
   },
   twitter: {
     card: "summary_large_image",
     title: "Txema Albero — Software Engineer & Tech Lead",
     description:
-      "Portfolio inmersivo con escena 3D interactiva. Next.js, React Three Fiber, GLSL.",
+      "Software Engineer & Tech Lead: ERPs a medida con Odoo, automatización de procesos y aplicaciones full-stack con Python y Next.js.",
   },
 };
 
